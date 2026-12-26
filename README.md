@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" width="100%" alt="Mohamed. I draw logos that grow with small projects.">
 
-I design logos, improve websites and translate into Spanish and Arabic for open source projects.
+I design logos and illustrations, improve websites and translate into Spanish and Arabic for open source projects.
 
 ## Logo for Open Source Discovery Platform
 
@@ -11,6 +11,16 @@ The mark above is one I made for a site that helps people find small projects th
 <a href="https://open-source-discovery-platform.vercel.app"><img src="assets/osdp-site.png" width="100%" alt="The logo in the site's navigation bar"></a>
 
 [Visit the site](https://open-source-discovery-platform.vercel.app) · [See the accepted work](https://github.com/hannahro15/open-source-discovery-platform/pull/287)
+
+## Illustrations for Elephant
+
+A private messaging app. I drew a herd of elephants for its empty screens: no chats, no calls, no starred messages and no broadcast lists. Each drawing uses a single colour that the app takes from its theme, so the same file works in light and dark. I also added them to the app's code.
+
+> "Looks great, thanks Mohamed. Keep the eyes and the calves on the ground line, they read much better this way." — [Suman, Elephant](https://github.com/CommandLineCoding/Elephant/pull/564)
+
+<a href="https://github.com/CommandLineCoding/Elephant"><img src="assets/elephant-herd.png" width="100%" alt="Four line drawings: an elephant greeting a dashed friend, one lifting a phone, a calf on another's back reaching for a star, and one calling to three calves"></a>
+
+[Visit Elephant](https://github.com/CommandLineCoding/Elephant) · [See the accepted work](https://github.com/CommandLineCoding/Elephant/pull/564)
 
 ## Website polish for AstroIdentify
 
