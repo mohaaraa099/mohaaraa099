@@ -11,3 +11,13 @@ The mark above is one I made for a site that helps people find small projects th
 <a href="https://open-source-discovery-platform.vercel.app"><img src="assets/osdp-site.png" width="100%" alt="The logo in the site's navigation bar"></a>
 
 [Visit the site](https://open-source-discovery-platform.vercel.app) · [See the accepted work](https://github.com/hannahro15/open-source-discovery-platform/pull/287)
+
+## Website polish for AstroIdentify
+
+A tool that names the stars and galaxies in a telescope image. I designed the 404 page, a constellation drawn over the Orion Nebula, and the preview image for shared links. I also made the images lighter: in mobile Lighthouse tests, the main content of the home page went from 9.9 to 3.7 seconds.
+
+> "These screens look amazing and you did a great job with the creativity." — [Adrit, project owner](https://github.com/Adrit-3001/AstroIdentify/pull/28)
+
+<a href="https://www.astroidentify.space/analye.html"><img src="assets/astroidentify-404.jpg" width="100%" alt="The number 404 drawn as a constellation over a photo of the Orion Nebula, with the text: This one isn't on any chart."></a>
+
+[See the 404 page live](https://www.astroidentify.space/analye.html) · [See the accepted work](https://github.com/Adrit-3001/AstroIdentify/pull/28)
