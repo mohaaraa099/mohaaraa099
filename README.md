@@ -24,8 +24,8 @@ A tool that names the stars and galaxies in a telescope image. I designed the 40
 
 ## Girru in Spanish and Arabic
 
-An open source app for working with AI agents. I translated the sign-in, setup and shared texts into Spanish, and the microphone, camera and meeting summary messages into Arabic.
+An open source app for working with AI agents. I translated the sign-in, setup, main window and chat into Spanish, more than 1,100 texts, and the microphone, camera and meeting summary messages into Arabic.
 
 > "¡Muchas gracias! شكرًا جزيلًا … and welcome to Girru!" — [9mtm, Girru](https://github.com/Dpro-at/Girru/pull/538)
 
-See the accepted work: [Spanish](https://github.com/Dpro-at/Girru/pull/538) · [Arabic](https://github.com/Dpro-at/Girru/pull/539)
+See the accepted work: [Spanish sign-in and setup](https://github.com/Dpro-at/Girru/pull/538) · [main window](https://github.com/Dpro-at/Girru/pull/540) · [chat](https://github.com/Dpro-at/Girru/pull/541) · [Arabic](https://github.com/Dpro-at/Girru/pull/539)
