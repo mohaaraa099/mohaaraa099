@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" width="100%" alt="Mohamed. I draw logos that grow with small projects.">
 
-I design logos and improve websites for open source projects.
+I design logos, improve websites and translate into Spanish and Arabic for open source projects.
 
 ## Logo for Open Source Discovery Platform
 
@@ -21,3 +21,11 @@ A tool that names the stars and galaxies in a telescope image. I designed the 40
 <a href="https://www.astroidentify.space/analye.html"><img src="assets/astroidentify-404.jpg" width="100%" alt="The number 404 drawn as a constellation over a photo of the Orion Nebula, with the text: This one isn't on any chart."></a>
 
 [See the 404 page live](https://www.astroidentify.space/analye.html) · [See the accepted work](https://github.com/Adrit-3001/AstroIdentify/pull/28)
+
+## Girru in Spanish and Arabic
+
+An open source app for working with AI agents. I translated the sign-in, setup and shared texts into Spanish, and the microphone, camera and meeting summary messages into Arabic.
+
+> "¡Muchas gracias! شكرًا جزيلًا … and welcome to Girru!" — [9mtm, Girru](https://github.com/Dpro-at/Girru/pull/538)
+
+See the accepted work: [Spanish](https://github.com/Dpro-at/Girru/pull/538) · [Arabic](https://github.com/Dpro-at/Girru/pull/539)
