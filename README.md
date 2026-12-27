@@ -39,3 +39,23 @@ An open source app for working with AI agents. I translated the sign-in, setup, 
 > "¡Muchas gracias! شكرًا جزيلًا … and welcome to Girru!" — [9mtm, Girru](https://github.com/Dpro-at/Girru/pull/538)
 
 See the accepted work: [Spanish sign-in and setup](https://github.com/Dpro-at/Girru/pull/538) · [main window](https://github.com/Dpro-at/Girru/pull/540) · [chat](https://github.com/Dpro-at/Girru/pull/541) · [Arabic](https://github.com/Dpro-at/Girru/pull/539)
+
+## Open Source Radar
+
+A site that finds beginner-friendly issues in open source projects. I translated its "For you" page into Spanish, then added a button that offers "help wanted" issues when a language has only a few beginner ones.
+
+> "Merged, thanks Mohamed. Two in one day." — [Tanbir, Open Source Radar](https://github.com/TanbirRamim/open-source-radar/pull/1047)
+
+[Visit the site](https://radar.tanbirramim.com/) · See the accepted work: [Spanish page](https://github.com/TanbirRamim/open-source-radar/pull/1045) · [new button](https://github.com/TanbirRamim/open-source-radar/pull/1047)
+
+## Light and dark theme for Wirelight
+
+A macOS menu bar app for WireGuard tunnels. I made its website follow the light or dark setting of your system.
+
+[Visit the site](https://boatngin.github.io/wirelight/) · [See the accepted work](https://github.com/boatngin/wirelight/pull/86)
+
+## Yardmaster in Spanish
+
+An app that shows what the AI coding agents on your computer are doing. I translated the first part of it into Spanish: the common texts, the main window and the ports screen.
+
+[Visit the site](https://getyardmaster.app) · [See the accepted work](https://github.com/bartan34/yardmaster/pull/85)
