@@ -1,0 +1,43 @@
+name: Ask me for a design or a translation
+description: A logo, illustrations, a website improvement, or a text in Spanish or Arabic.
+title: "Request: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Hi! Tell me about your project and I'll reply here. You can write in English, Spanish or Arabic.
+
+        **This page is public.** Please don't include private details such as phone numbers or passwords.
+  - type: dropdown
+    id: need
+    attributes:
+      label: What do you need?
+      multiple: true
+      options:
+        - Logo
+        - Illustrations
+        - Website improvement
+        - Spanish translation
+        - Arabic translation
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to your project
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Tell me a bit more
+      description: What it's for, who will see it, and any examples you like.
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: When do you need it?
+      placeholder: No rush, or a date

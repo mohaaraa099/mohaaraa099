@@ -2,6 +2,10 @@
 
 I design logos and illustrations, improve websites and translate into Spanish and Arabic for open source projects.
 
+**Need a logo, illustrations, or a translation into Spanish or Arabic?** Tell me what you have in mind. You can write in English, Spanish or Arabic.
+
+<a href="https://github.com/mohaaraa099/mohaaraa099/issues/new?template=request.yml"><img src="assets/ask-button.svg" height="48" alt="Tell me about your project"></a>
+
 ## Logo for Open Source Discovery Platform
 
 The mark above is one I made for a site that helps people find small projects that need a hand. It's a young fern shoot that curls into a magnifying glass around a seed, and it stays readable at 16 pixels in a browser tab.
