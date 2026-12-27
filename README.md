@@ -22,6 +22,16 @@ A private messaging app. I drew a herd of elephants for its empty screens: no ch
 
 [Visit Elephant](https://github.com/CommandLineCoding/Elephant) · [See the accepted work](https://github.com/CommandLineCoding/Elephant/pull/564)
 
+## Illustrations for DiabStep
+
+An app in Arabic that helps people with diabetes check their feet. I drew the pictures that show how to take a good photo, and added them to the app's code.
+
+> "I tested it on an iPhone and it looks great." — [2ve2, DiabStep](https://github.com/2ve2/diabetic/pull/28)
+
+<a href="https://github.com/2ve2/diabetic"><img src="assets/diabstep-tips.png" width="480" alt="The tips screen in Arabic: a clear foot with a check mark, a dark one and a blurry one with crosses, then tips about good light and the right distance, each with its drawing"></a>
+
+[Visit DiabStep](https://github.com/2ve2/diabetic) · [See the accepted work](https://github.com/2ve2/diabetic/pull/28)
+
 ## Website polish for AstroIdentify
 
 A tool that names the stars and galaxies in a telescope image. I designed the 404 page, a constellation drawn over the Orion Nebula, and the preview image for shared links. I also made the images lighter: in mobile Lighthouse tests, the main content of the home page went from 9.9 to 3.7 seconds.
