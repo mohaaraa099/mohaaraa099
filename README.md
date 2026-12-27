@@ -6,6 +6,8 @@ I design logos and illustrations, improve websites and translate into Spanish an
 
 <a href="https://github.com/mohaaraa099/mohaaraa099/issues/new?template=request.yml"><img src="assets/ask-button.svg" height="48" alt="Tell me about your project"></a>
 
+I take on a few requests at a time, so I may be slow to reply or not able to do them all.
+
 ## Logo for Open Source Discovery Platform
 
 The mark above is one I made for a site that helps people find small projects that need a hand. It's a young fern shoot that curls into a magnifying glass around a seed, and it stays readable at 16 pixels in a browser tab.
