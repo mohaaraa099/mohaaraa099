@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Mohamed. I draw logos that grow with small projects.">
+<img src="assets/banner.svg" width="100%" alt="Mohamed. I see it. I get it done.">
 
 I design logos and illustrations, improve websites and translate into Spanish and Arabic for open source projects.
 
@@ -7,26 +7,6 @@ I design logos and illustrations, improve websites and translate into Spanish an
 <a href="https://github.com/mohaaraa099/mohaaraa099/issues/new?template=request.yml"><img src="assets/ask-button.svg" height="48" alt="Tell me about your project"></a>
 
 I take on a few requests at a time, so I may be slow to reply or not able to do them all.
-
-## Logo for Open Source Discovery Platform
-
-The mark above is one I made for a site that helps people find small projects that need a hand. It's a young fern shoot that curls into a magnifying glass around a seed, and it stays readable at 16 pixels in a browser tab.
-
-> "Logo looks fab!" — [Hannah, project owner](https://github.com/hannahro15/open-source-discovery-platform/pull/287)
-
-<a href="https://open-source-discovery-platform.vercel.app"><img src="assets/osdp-site.png" width="100%" alt="The logo in the site's navigation bar"></a>
-
-[Visit the site](https://open-source-discovery-platform.vercel.app) · [See the accepted work](https://github.com/hannahro15/open-source-discovery-platform/pull/287)
-
-## Illustrations for Elephant
-
-A private messaging app. I drew a herd of elephants for its empty screens: no chats, no calls, no starred messages and no broadcast lists. Each drawing uses a single colour that the app takes from its theme, so the same file works in light and dark. I also added them to the app's code.
-
-> "Looks great, thanks Mohamed. Keep the eyes and the calves on the ground line, they read much better this way." — [Suman, Elephant](https://github.com/CommandLineCoding/Elephant/pull/564)
-
-<a href="https://github.com/CommandLineCoding/Elephant"><img src="assets/elephant-herd.png" width="100%" alt="Four line drawings: an elephant greeting a dashed friend, one lifting a phone, a calf on another's back reaching for a star, and one calling to three calves"></a>
-
-[Visit Elephant](https://github.com/CommandLineCoding/Elephant) · [See the accepted work](https://github.com/CommandLineCoding/Elephant/pull/564)
 
 ## Illustrations for DiabStep
 
@@ -38,6 +18,16 @@ An app in Arabic that helps people with diabetes check their feet. I drew the pi
 
 [Visit DiabStep](https://github.com/2ve2/diabetic) · [See the accepted work](https://github.com/2ve2/diabetic/pull/28)
 
+## Illustrations for Elephant
+
+A private messaging app. I drew a herd of elephants for its empty screens: no chats, no calls, no starred messages and no broadcast lists. Each drawing uses a single colour that the app takes from its theme, so the same file works in light and dark. I also added them to the app's code.
+
+> "Looks great, thanks Mohamed. Keep the eyes and the calves on the ground line, they read much better this way." — [Suman, Elephant](https://github.com/CommandLineCoding/Elephant/pull/564)
+
+<a href="https://github.com/CommandLineCoding/Elephant"><img src="assets/elephant-herd.png" width="100%" alt="Four line drawings: an elephant greeting a dashed friend, one lifting a phone, a calf on another's back reaching for a star, and one calling to three calves"></a>
+
+[Visit Elephant](https://github.com/CommandLineCoding/Elephant) · [See the accepted work](https://github.com/CommandLineCoding/Elephant/pull/564)
+
 ## Website polish for AstroIdentify
 
 A tool that names the stars and galaxies in a telescope image. I designed the 404 page, a constellation drawn over the Orion Nebula, and the preview image for shared links. I also made the images lighter: in mobile Lighthouse tests, the main content of the home page went from 9.9 to 3.7 seconds.
@@ -47,6 +37,16 @@ A tool that names the stars and galaxies in a telescope image. I designed the 40
 <a href="https://www.astroidentify.space/analye.html"><img src="assets/astroidentify-404.jpg" width="100%" alt="The number 404 drawn as a constellation over a photo of the Orion Nebula, with the text: This one isn't on any chart."></a>
 
 [See the 404 page live](https://www.astroidentify.space/analye.html) · [See the accepted work](https://github.com/Adrit-3001/AstroIdentify/pull/28)
+
+## Logo for Open Source Discovery Platform
+
+A site that helps people find small projects that need a hand. I drew its logo: a young fern shoot that curls into a magnifying glass around a seed, and it stays readable at 16 pixels in a browser tab.
+
+> "Logo looks fab!" — [Hannah, project owner](https://github.com/hannahro15/open-source-discovery-platform/pull/287)
+
+<a href="https://open-source-discovery-platform.vercel.app"><img src="assets/osdp-site.png" width="100%" alt="The logo in the site's navigation bar"></a>
+
+[Visit the site](https://open-source-discovery-platform.vercel.app) · [See the accepted work](https://github.com/hannahro15/open-source-discovery-platform/pull/287)
 
 ## Girru in Spanish and Arabic
 
