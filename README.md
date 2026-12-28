@@ -8,6 +8,16 @@ I design logos and illustrations, improve websites and translate into Spanish an
 
 I take on a few requests at a time, so I may be slow to reply or not able to do them all.
 
+## App icon for Barnaby
+
+A desktop butler for Windows that listens, talks back and runs entirely on your own PC. I designed its icon: the glowing ring from the app becomes a face, with two eyes and a red bow tie. I redrew the small sizes one by one, so it stays clear at 16 pixels.
+
+> "This is the best choice for Barnaby, I'm really happy with it!" — [N3madebug, Barnaby](https://github.com/N3madebug/barnaby/issues/5)
+
+<a href="https://github.com/N3madebug/barnaby"><img src="assets/barnaby-icon.png" width="100%" alt="Barnaby's icon at 256, 48, 32 and 16 pixels on light and dark: a glowing cyan ring as a face, with two eyes and a red bow tie"></a>
+
+[Visit Barnaby](https://github.com/N3madebug/barnaby) · [See the accepted work](https://github.com/N3madebug/barnaby/pull/7)
+
 ## Illustrations for DiabStep
 
 An app in Arabic that helps people with diabetes check their feet. I drew the pictures that show how to take a good photo, and added them to the app's code.
