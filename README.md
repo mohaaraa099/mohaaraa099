@@ -8,6 +8,34 @@ I design logos and illustrations, improve websites and translate into Spanish an
 
 I take on a few requests at a time, so I may be slow to reply or not able to do them all.
 
+## Logo for AutoDash
+
+A Geometry Dash mod whose AI learns to finish levels by trying again and again. I designed its logo and icons: three attempts at the same level, where the first two crash and the third keeps going.
+
+> "This commit details exactly what I needed and more, looks good to me." — [Pachrijam, AutoDash](https://github.com/Pachrijam/AutoDash/pull/28)
+
+<a href="https://github.com/Pachrijam/AutoDash"><img src="assets/autodash-logo.png" width="100%" alt="The AutoDash logo on light and dark, with its icon at 128, 64 and 48 pixels"></a>
+
+[Visit AutoDash](https://github.com/Pachrijam/AutoDash) · [See the accepted work](https://github.com/Pachrijam/AutoDash/pull/28)
+
+## Preview image for Arabic Dev Wall
+
+A wall where every Arab developer can add their own card. I made the picture that appears when someone shares the link, with the name built out of bricks, and added it to the site's code.
+
+> "The brick wall image came out great, and the OG/Twitter tags are exactly right." — [mohmad-dev, Arabic Dev Wall](https://github.com/mohmad-dev/arabic-dev-wall/pull/25)
+
+<a href="https://mohmad-dev.github.io/arabic-dev-wall/"><img src="assets/arabic-dev-wall.png" width="100%" alt="The words Arabic Dev Wall built out of bricks, above a row of eight developers and an empty spot with a plus sign"></a>
+
+[Visit the site](https://mohmad-dev.github.io/arabic-dev-wall/) · [See the accepted work](https://github.com/mohmad-dev/arabic-dev-wall/pull/25)
+
+## Fotonido in Arabic
+
+An app that backs up the photos on your phone to your own computer, with no cloud. I went through its 127 sentences in Arabic and rewrote the 30 that sounded unnatural or too literal.
+
+> "Thank you, this reads much more naturally." — [mahabub407, Fotonido](https://github.com/mahabub407/fotonido/pull/15)
+
+[Visit Fotonido](https://github.com/mahabub407/fotonido) · [See the accepted work](https://github.com/mahabub407/fotonido/pull/15)
+
 ## App icon for Barnaby
 
 A desktop butler for Windows that listens, talks back and runs entirely on your own PC. I designed its icon: the glowing ring from the app becomes a face, with two eyes and a red bow tie. I redrew the small sizes one by one, so it stays clear at 16 pixels.
