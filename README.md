@@ -8,6 +8,16 @@ I design logos and illustrations, improve websites and translate into Spanish an
 
 I take on a few requests at a time, so I may be slow to reply or not able to do them all.
 
+## Preview image for SyncCycle
+
+A free, private app to track your menstrual cycle and, if you want, share care with someone you trust. I designed the picture that appears when someone shares the link, with its logo, its own typefaces and three real screens. I also checked that nothing important gets cut when GitHub trims the image.
+
+> "You were incredibly quick, understood exactly what I was looking for, and were more than happy to make adjustments until everything was just right." — [Amaar, SyncCycle](https://github.com/Amaar-Ali/SyncCycle/issues/17)
+
+<a href="https://sync-cycle.vercel.app"><img src="assets/synccycle-preview.png" width="100%" alt="The SyncCycle logo and name beside three phones showing the calendar, home and daily log screens"></a>
+
+[Visit SyncCycle](https://sync-cycle.vercel.app) · [See the project](https://github.com/Amaar-Ali/SyncCycle) · [See the accepted work](https://github.com/Amaar-Ali/SyncCycle/issues/17)
+
 ## Logo for AutoDash
 
 A Geometry Dash mod whose AI learns to finish levels by trying again and again. I designed its logo and icons: three attempts at the same level, where the first two crash and the third keeps going.
