@@ -18,6 +18,16 @@ A free, private app to track your menstrual cycle and, if you want, share care w
 
 [Visit SyncCycle](https://sync-cycle.vercel.app) · [See the project](https://github.com/Amaar-Ali/SyncCycle) · [See the accepted work](https://github.com/Amaar-Ali/SyncCycle/issues/17)
 
+## Preview image and logo for Sling
+
+A small coding agent in Python, made to be read from start to finish. I designed the picture that appears when someone shares the link, with the project's real code as its texture. I also redrew its slingshot mark with a curved fork and an elastic band, plus a simpler version for 16 pixels.
+
+> "What stood out wasn't the speed - it's that he read the project first. […] Quick, precise, and genuinely a pleasure to work with. Recommended without hesitation." — [Sling's maintainer](https://github.com/lywlywlywlywlyw/sling/pull/31#issuecomment-8256190900)
+
+<a href="https://github.com/lywlywlywlywlyw/sling"><img src="assets/sling-preview.png" width="100%" alt="The Sling name and slingshot mark with the line: a small, complete coding agent you can read end to end, over the project's own Python code"></a>
+
+[Visit Sling](https://github.com/lywlywlywlywlyw/sling) · [See the accepted work](https://github.com/lywlywlywlywlyw/sling/pull/31)
+
 ## Logo for AutoDash
 
 A Geometry Dash mod whose AI learns to finish levels by trying again and again. I designed its logo and icons: three attempts at the same level, where the first two crash and the third keeps going.
