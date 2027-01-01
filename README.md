@@ -28,6 +28,16 @@ A small coding agent in Python, made to be read from start to finish. I designed
 
 [Visit Sling](https://github.com/lywlywlywlywlyw/sling) · [See the accepted work](https://github.com/lywlywlywlywlyw/sling/pull/31)
 
+## Logo for Kick-off Glance
+
+An Android app that shows a young child's glucose as a football scene. I designed its new logo: a ball rolling across the pitch in the app's own colours. It comes in layers, so it fits round and square icons and the phone's own colour themes, and there is a matching ball for the status bar.
+
+> "Thank you for this, it looks great, and moving the sun for round icons was a good catch." — [Lanthanum89, Kick-off Glance](https://github.com/Lanthanum89/kickoff-glance/pull/10)
+
+<a href="https://github.com/Lanthanum89/kickoff-glance"><img src="assets/kickoff-glance-logo.png" width="100%" alt="The Kick-off Glance logo, a football on a pitch under the sun, as a square and a round icon, in single-colour versions, at small sizes and in the status bar"></a>
+
+[Visit Kick-off Glance](https://github.com/Lanthanum89/kickoff-glance) · [See the accepted work](https://github.com/Lanthanum89/kickoff-glance/pull/10)
+
 ## Logo for AutoDash
 
 A Geometry Dash mod whose AI learns to finish levels by trying again and again. I designed its logo and icons: three attempts at the same level, where the first two crash and the third keeps going.
